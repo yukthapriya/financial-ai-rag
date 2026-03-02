@@ -1,0 +1,36 @@
+# Core dependencies
+python-dotenv
+pydantic
+
+# Data fetching and processing
+yfinance
+requests
+pandas
+numpy
+
+# Vector database and embeddings
+chromadb
+sentence-transformers
+scikit-learn
+
+# LLM and RAG
+langchain
+langchain-community
+
+# Web UI
+streamlit
+streamlit-chat
+
+# Data analysis
+scipy
+ta
+
+# Testing
+pytest
+pytest-cov
+pytest-asyncio
+
+# Utilities
+tqdm
+loguru
+typer
