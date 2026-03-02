@@ -236,10 +236,6 @@ pytest tests/ -v --cov=.  # With coverage
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## License
-
-This project is licensed under the MIT License - see LICENSE file for details.
-
 ## Roadmap
 
 - [ ] Web UI (Streamlit)
@@ -258,13 +254,9 @@ For issues and questions:
 2. Create a new issue with detailed description
 3. Include error messages and system info
 
-## Disclaimer
-
-This system is for educational and research purposes. It should not be used as the sole basis for investment decisions. Always consult with financial advisors and conduct your own research.
-
 ## Authors
 
-- Your Name (@yourusername)
+- Yuktha Priya Masupalli
 
 ## Acknowledgments
 
